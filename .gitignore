@@ -1,0 +1,10 @@
+# AgentLens database folder
+.agentlens/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
